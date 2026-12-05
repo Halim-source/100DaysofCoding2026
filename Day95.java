@@ -17,7 +17,7 @@ public class Day95 {
   }
   static double bagi (int a,int b) {
     double hasil = (double) a /  b;
-    System.out.println(a+"/"+b+":"+hasil);
+    System.out.printf("%d+%d:%.2f",a,b,hasil);
     return hasil;
   }
  
