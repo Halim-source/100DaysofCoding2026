@@ -3,7 +3,7 @@ public class Day98 {
     if (batas >=10) {
       return;
     }
-    System.out.print(a+ " ");
+    System.out.print(b+" ");
     rekursif(b,a+b,batas +1);
   }
 
